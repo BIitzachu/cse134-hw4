@@ -28,15 +28,21 @@
 
       > main {
         flex: 1;
-        --card-width: 28rem;
+        display: flex;
         justify-content: center;
         align-items: center;
-
-        max-width: var(--card-width);
+        --card-width: 28rem;
         padding: var(--space-3);
-        border: var(--border);
-        border-block-start: var(--rule);
-        background: var(--panel);
+
+        main-card {
+            max-width: var(--card-width);
+            padding: var(--space-3);
+            border: var(--border);
+            border-block-start: var(--rule);
+            background: var(--panel);
+        }
+
+        
       }
 
       > footer {
@@ -53,9 +59,12 @@
   </header>
 
   <main>
+    <main-card>
+      <h1>06 · Flex page scaffold</h1>
     <p>Main — this region has <code>flex: 1</code>, so it grows to fill whatever height the header and footer leave over.</p>
     <p>There is barely any content here, yet the footer still sits at the bottom of the viewport. That is the whole trick.</p>
-  </main>
+    </main-card>
+</main>
 
   <footer>
     <p>Footer — pushed to the bottom by the growing main, not by positioning.</p>
