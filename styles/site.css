@@ -1,0 +1,43 @@
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+
+ body {
+  > header,
+  > nav,
+  > footer {
+    background: var(--panel);
+    padding-inline: var(--space-3);
+    padding-block: var(--space-2);
+  }
+
+  > header {
+    border-block-end: var(--border);
+  }
+
+   > nav {
+    border-block-end: var(--border);
+  } 
+
+  > footer {
+    border-block-start: var(--border);
+  }
+
+  .family-fresh {
+    view-transition-name: family-fresh;
+  }
+
+  .family-soft {
+    view-transition-name: family-soft;
+  }
+
+  .family-blue {
+    view-transition-name: family-blue;
+  }
+
+  .family-hard {
+    view-transition-name: family-hard;
+  }
+} 
