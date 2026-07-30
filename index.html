@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Home page for The CSE Cheese Society with site navigation, a cheese fact popover, and cheese of the month.">
   <title>Home</title>
   <link rel="stylesheet" href="styles/tokens.css">
   <link rel="stylesheet" href="styles/global.css">
@@ -107,8 +108,8 @@
     </section>
 
     <section>
-        <h2>Cheese Fact</h2>
-        <p>Cheese is one of the world’s oldest prepared foods, with evidence of cheesemaking dating back thousands of years.</p>
+        <h2><button type="button" commandfor="cheese-fact-popover" command="toggle-popover">Cheese Fact</button></h2>
+        <p id="cheese-fact-popover" popover>Cheese is one of the world’s oldest prepared foods, with evidence of cheesemaking dating back thousands of years.</p>
     </section>
 </main>
 
