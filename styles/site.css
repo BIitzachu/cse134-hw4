@@ -19,7 +19,6 @@
     gap: 0;
     padding: var(--space-2) var(--space-3);
     border-block-end: var(--border);
-    background: var(--panel);
   }
 
    > nav {
@@ -27,6 +26,7 @@
   } 
 
   > footer {
+    padding: var(--space-2) var(--space-3);
     border-block-start: var(--border);
   }
 
