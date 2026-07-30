@@ -12,12 +12,7 @@ body {
   margin-block-end: var(--space-2);
 }
 
-.family-links a {
-  text-decoration: none;
-}
-
 .family-links img {
-  display: block;
   margin-inline: auto;
 }
 
