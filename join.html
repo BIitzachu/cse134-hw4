@@ -8,37 +8,7 @@
   <link rel="stylesheet" href="styles/tokens.css">
   <link rel="stylesheet" href="styles/global.css">
   <link rel="stylesheet" href="styles/site.css">
-  <!--
-    FLEX PAGE SCAFFOLD
-    The body is a flex column at least as tall as the viewport. Header and
-    footer take their natural height; main has flex: 1, so it grows to
-    absorb the leftover space and pushes the footer to the bottom even
-    when the content is short.
-  -->
-  <style>
-    body {
-      display: flex;
-      flex-direction: column;
-      min-height: 100svh;
-      
-      > main {
-        flex: 1;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        --card-width: 28rem;
-        padding: var(--space-3);
-
-        form-card {
-            max-width: var(--card-width);
-            padding: var(--space-3);
-            border: var(--border);
-            border-block-start: var(--rule);
-            background: var(--panel);
-        }
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="styles/join.css">
 </head>
 <body>
   <header>
@@ -54,16 +24,12 @@
       <li><a href="guide/index.html">Cheese Guide</a></li>
     </ul>
   </nav>
-  
-  <h1>Join The CSE Cheese Society</h1>
-  <p>Membership is free, meetings are monthly, and the cheese is real.
-  Fill out the form and the Keeper of the Cave will be in touch.</p>
-  
 
   <main>
-    
     <form-card>
-        <h2>Form fields:</h2>
+        <h1>Join The CSE Cheese Society</h1>
+        <p>Membership is free, meetings are monthly, and the cheese is real.
+        Fill out the form and the Keeper of the Cave will be in touch.</p>
         <form>
           <label for="name">Name</label>
           <input id="name" name="name" type="text" required>
@@ -108,7 +74,7 @@
       </ul>
       <button type="button" commandfor="why-join-dialog" command="close">I'm convinced</button>
     </dialog>
-</main>
+  </main>
 
   <footer>
     <p>Copyright 2026 The CSE Cheese Society. Cheese responsibly.</p>

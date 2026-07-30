@@ -1,0 +1,24 @@
+body {
+  --card-width: 28rem;
+
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+
+  > main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: var(--space-3);
+
+    > article {
+      max-width: var(--card-width);
+      padding: var(--space-3);
+      border: var(--border);
+      border-block-start: var(--rule);
+      background: var(--panel);
+      text-align: center;
+    }
+  }
+}

@@ -28,4 +28,14 @@ body {
     border-block-start: var(--border);
     background: var(--panel);
   }
+
+  main .family-nav {
+    display: flex;
+    gap: var(--space-2);
+    margin: 0 0 var(--space-2);
+  }
+
+  main .family-nav a {
+    text-decoration: none;
+  }
 }
